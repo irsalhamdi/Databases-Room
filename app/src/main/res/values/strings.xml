@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Databases Room</string>
+    <string name="content_description_account">account</string>
+    <string name="text_input_layout_hint">Task</string>
+    <string name="edit_text_hint">New Task</string>
+    <string name="edit_text_description_hint">New Description</string>
+    <string name="content_description_add_details">Add Details</string>
+    <string name="content_description_add_task_start">Start Task</string>
+    <string name="button_save_task">Save</string>
+</resources>
