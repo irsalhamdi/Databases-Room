@@ -7,4 +7,8 @@
     <string name="content_description_add_details">Add Details</string>
     <string name="content_description_add_task_start">Start Task</string>
     <string name="button_save_task">Save</string>
+    <string name="add_new_list_button_text">Add New List</string>
+    <string name="android_hint_list_name">List Name</string>
+    <string name="createButtonText">Create</string>
+    <string name="cancelButtonText">Cancel</string>
 </resources>

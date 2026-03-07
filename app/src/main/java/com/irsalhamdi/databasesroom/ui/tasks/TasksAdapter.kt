@@ -4,7 +4,7 @@ import android.graphics.Paint
 import android.view.ViewGroup
 import android.view.LayoutInflater
 import android.annotation.SuppressLint
-import com.irsalhamdi.databasesroom.data.Task
+import com.irsalhamdi.databasesroom.data.model.Task
 import androidx.recyclerview.widget.RecyclerView
 import com.irsalhamdi.databasesroom.databinding.ItemTaskBinding
 
@@ -38,6 +38,10 @@ class TasksAdapter(private val listener: TaskListener): RecyclerView.Adapter<Tas
     inner class ViewHolder(private val binding: ItemTaskBinding) : RecyclerView.ViewHolder(binding.root) {
         fun bind(task: Task) {
             binding.apply {
+                root.setOnLongClickListener {
+                    listener.onTaskDeleted(task)
+                    true
+                }
                 textViewTitle.text = task.title
                 textViewDetail.text = task.description
                 materialCheckBox.isChecked = task.isCompleted
